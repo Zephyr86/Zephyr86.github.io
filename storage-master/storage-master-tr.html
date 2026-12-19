@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ApeXO Apps Storage Master gizlilik politikası">
+  <title>Storage Master – Gizlilik Politikası | ApeXO Apps</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.7; }
+    body { margin: 0; padding: 2rem 1.25rem; }
+    main { max-width: 46rem; margin: 0 auto; }
+    header { border-bottom: 1px solid currentColor; padding-bottom: 1rem; }
+    h1 { line-height: 1.2; }
+    h2 { margin-top: 2rem; line-height: 1.3; }
+    a { color: light-dark(#005d94, #74caff); overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>ApeXO Apps · Storage Master</p>
+      <nav aria-label="Gizlilik merkezi ve dil"><a href="https://zephyr86.github.io/">ApeXO Apps gizlilik merkezi</a> · <a href="storage-master-en.html" hreflang="en" lang="en">English</a></nav>
+      <h1>Gizlilik Politikası</h1>
+      <p>Son güncelleme <time datetime="2026-12-19">19 Aralık 2026</time> · Windows ve Android · V0.9.10</p>
+    </header>
+    <section>
+      <h2>Depolama ve sistem verileri</h2>
+      <p>Storage Master, seçtiğiniz veya işletim sisteminin erişime açtığı kapsamdaki dosya adlarını, türlerini, boyutlarını ve zaman damgalarını cihazınızda işler. Windows yinelenen dosya analizi, seçilen kapsamdaki aynı boyutlu adayların eşleşmesini doğrulamak için içeriklerini yerel olarak okur. Temizleme işlemleri önizleme ve kullanıcı onayına bağlıdır.</p>
+      <p>Depolama kapasitesi, RAM, CPU, güç ve desteklenen sistem sağlığı bilgileri yerel olarak alınır. Android'de uygulama yöneticisi sistemin görünür kıldığı başlatılabilir uygulamaları listeler. Kullanım istatistikleri, sistemin ayrı kullanım erişimi iznine bağlıdır. Dosya, klasör, fotoğraf ve video erişimi sistem seçicisi üzerinden belirlediğiniz kapsamla sınırlıdır. İsteğe bağlı depolama bildirimi WorkManager ile zamanlanır ve bildirim izni gerektirir.</p>
+      <p>Uygulama kullanıcı hesabı, reklam, ödeme veya geliştiriciye otomatik ölçüm gönderimi içermez.</p>
+    </section>
+    <section>
+      <h2>Yerel kayıtların korunması ve silinmesi</h2>
+      <p>Windows Tam Tarama, dosya ve klasör adlarını, yerel yolları, boyutları ve diğer tarama verilerini cihazdaki SQLite indeksine kaydeder. Tamamlanan sonuçlar tarama geçmişinde görünür. Kısmi sonuçlar onayınızla saklanabilir. Açık veya korumalı son sonuçlar dışındaki izinli geçmiş kayıtlarını uygulama içinden kaldırabilirsiniz. Karşılaştırma için oluşturulan geçici çalışma dosyası normal kapanışta temizlenir.</p>
+      <p>Tercihler, ölçüm geçmişi, rastgele uygulama cihaz kimliği ve içe aktarılan cihaz raporları yerel olarak saklanır. Bu kayıtlar ilgili yerel veri ve geçmiş yönetimi işlemleri ile kaldırılıncaya kadar saklanabilir. Cihaz raporlarını uygulama içinden kaldırabilirsiniz. Dışa aktarılan kopyaları seçtiğiniz hedefte yönetirsiniz. İşletim sistemi izinlerinin kaldırılması gelecekteki erişimi sınırlar.</p>
+      <p>Yerel dosya erişimi işletim sisteminin izin ve kapsam sınırlarına bağlıdır. Ham tarama yolları ve indeks içeriği GitHub'a, MCP'ye veya cihaz raporlarına otomatik olarak aktarılmaz. Storage Master, seçilen kişisel dosyalarınızın geliştirici tarafından erişilebilen bir yedeğini oluşturmaz.</p>
+    </section>
+    <section>
+      <h2>Başlattığınız veri paylaşımı</h2>
+      <p>Bir cihaz raporunda paylaşmak istediğiniz alanları seçersiniz. Onaydan sonra JSON veya Markdown raporu seçtiğiniz konuma kaydedebilir ya da sistem paylaşım ekranından seçtiğiniz alıcıya gönderebilirsiniz. Alıcı uygulama veya depolama sağlayıcısı, kopyayı kendi veri işleme koşullarına göre yönetebilir.</p>
+      <p>Windows Geliştirici Modu'nda onayladığınız GitHub doğrulaması, uzak dalı sorgulamak için GitHub'a depo ve dal bilgisini iletir. Onaylı MCP Bridge çıktıları seçtiğiniz rapor alanlarını yerel stdio istemcisine salt okunur biçimde sunar. İstemcinin veriyi kendi hizmetine iletmesi halinde ilgili hizmetin koşulları geçerlidir. Android uygulaması bu GitHub sorgusunu veya MCP sunucusunu çalıştırmaz.</p>
+    </section>
+    <section>
+      <h2>Web sitesi barındırması</h2>
+      <p>Bu gizlilik sayfası GitHub Pages üzerinde barındırılır. GitHub, güvenlik amacıyla web sitesi ziyaretçilerinin IP adreslerini kaydeder ve saklar. Bu işlem web sayfasının barındırılması kapsamındadır. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages veri işleme bilgileri</a>.</p>
+    </section>
+    <section>
+      <h2>Geliştirici ve gizlilik iletişimi</h2>
+      <p>Storage Master'ın geliştiricisi ApeXO Apps'tir. Gizlilik, veri yönetimi ve destek konularındaki taleplerinizi <a href="mailto:zephyr8672@gmail.com">zephyr8672@gmail.com</a> adresinden iletebilirsiniz.</p>
+    </section>
+  </main>
+</body>
+</html>
